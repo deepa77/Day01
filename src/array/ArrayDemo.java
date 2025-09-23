@@ -1,5 +1,5 @@
 package array;
-
+// This is the array program in java to input elements in different way
 public class ArrayDemo {
 
 	public static void main(String[] args) {
